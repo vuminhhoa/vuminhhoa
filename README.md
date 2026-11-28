@@ -23,12 +23,12 @@ Finance, Plan, Chat and News are [AtticLoom](https://atticloom.com) products (si
 ## Recent writing
 
 <!-- BLOG-POST-LIST:START -->
-- [A strict CSP and Trusted Types for a Vite single-page app](https://vuminhhoa.com/en/blog/csp-trusted-types-vite-spa)
-- [Building a small site with AI agents and BMAD: what the paperwork bought](https://vuminhhoa.com/en/blog/ai-agent-bmad-side-project-review)
-- [Reporting browser errors without sending user data](https://vuminhhoa.com/en/blog/client-error-reporting-no-user-data)
-- [PHP2Shell &lpar;CVE-2026-109618/109619&rpar;: check your version, patch, mitigate](https://vuminhhoa.com/en/blog/php2shell-check-patch-mitigate)
-- [AI and the October 2026 vulnerability storm: what the numbers show](https://vuminhhoa.com/en/blog/ai-vulnerability-surge-october-2026)
-- [Bugs in a teaching ext2 simulator, and the tests that keep them fixed](https://vuminhhoa.com/en/blog/ext2-simulator-bugs-model-fuzzing)<!-- BLOG-POST-LIST:END -->
+- [Docker internal networks for egress, after my own guard broke backups](https://vuminhhoa.com/en/blog/docker-internal-networks-egress-control)
+- [SSE cost 118 KB per device on Spring MVC: moving to Centrifugo](https://vuminhhoa.com/en/blog/sse-tomcat-to-centrifugo)
+- [grep -q under pipefail: how a match made my deploy script skip the deploy](https://vuminhhoa.com/en/blog/grep-q-pipefail-sigpipe-bash)
+- [One-click updates for a macOS app built from source, with a root daemon](https://vuminhhoa.com/en/blog/macos-app-self-update-from-source)
+- [Merging two repos into a monorepo: what git log, blame and --follow see](https://vuminhhoa.com/en/blog/git-subtree-monorepo-keep-history)
+- [A strict CSP and Trusted Types for a Vite single-page app](https://vuminhhoa.com/en/blog/csp-trusted-types-vite-spa)<!-- BLOG-POST-LIST:END -->
 
 [All posts →](https://vuminhhoa.com/en/blog)
 
