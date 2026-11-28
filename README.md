@@ -1,10 +1,10 @@
-# Hi, I'm Hoa 👋
+# Hi, I'm James M. Vu (Vũ Minh Hoà) 👋
 
 Software engineer at **[Sapo](https://www.sapo.vn)** in Hanoi, working mostly in **Java & Spring Boot** on the order-processing platform for enterprise merchants (10k+ orders a day for the largest one), with some React and React Native along the way.
 
-Outside work I build local-first apps and self-host them on my own VPS, then write up what broke.
+Outside work I run **[AtticLoom](https://github.com/atticloom)**, a one-person studio: I build local-first apps and self-host them on my own servers, then write up what broke.
 
-[Website](https://vuminhhoa.com) · [Blog](https://vuminhhoa.com/en/blog) · [LinkedIn](https://www.linkedin.com/in/hoavuminh/) · [Email](mailto:hoavm.work@gmail.com)
+[Website](https://vuminhhoa.com) · [Blog](https://vuminhhoa.com/en/blog) · [AtticLoom](https://atticloom.com) · [LinkedIn](https://www.linkedin.com/in/hoavuminh/) · [X](https://x.com/heyjamesvu) · [Email](mailto:hoavm.work@gmail.com)
 
 ## Projects
 
@@ -12,11 +12,13 @@ Outside work I build local-first apps and self-host them on my own VPS, then wri
 |---|---|---|
 | **[MacSentry](https://github.com/vuminhhoa/macsentry)** | Open-source macOS security monitor: a root daemon and an Endpoint Security helper that report remote access, persistence and tampering to Telegram | Swift, Endpoint Security, launchd |
 | **[seo-analyzer](https://github.com/vuminhhoa/seo-analyzer)** | Open-source SEO and readability checker [on npm](https://www.npmjs.com/package/@vuminhhoa/seo-analyzer): 29 checks reviewed against current Google guidance, forked from Yoast's `yoastseo` and synced with upstream | JavaScript, React, Vitest |
-| **[Financial Plan](https://finance.vuminhhoa.com/)** | Local-first budgeting PWA: works offline, two-way sync in one request, tamper-evident PostgreSQL audit log | React, Fastify, PostgreSQL, IndexedDB |
-| **[Personal OS](https://note.vuminhhoa.com/)** | Day planner built around fixed anchors; offline-first, real-time sync across devices | React, RxDB, Spring Boot, SSE, Redis |
-| **[News trend tracker](https://news.vuminhhoa.com/)** | Pulls ~95 Vietnamese news feeds, clusters articles into topics and summarizes what drives each one | Bun, SQLite, embeddings, HDBSCAN, LLM |
-| **[E2EE chat](https://chat.vuminhhoa.com/)** | Chat with end-to-end encryption: only the people in a conversation can read it | React, Fastify, Socket.IO, libsodium |
-| **[Homelab](https://grafana.vuminhhoa.com/public-dashboards/cc739683c8c44b629e33128a0dc8847d)** | Self-hosted VPS running these backends, with infrastructure and monitoring as code | Docker, Cloudflare Tunnel, Prometheus, Grafana, Loki |
+| **[Finance](https://finance.atticloom.com/)** | Local-first budgeting PWA: works offline, two-way sync in one request, tamper-evident PostgreSQL audit log | React, Fastify, PostgreSQL, IndexedDB |
+| **[Plan](https://plan.atticloom.com/)** | Day planner built around fixed anchors; offline-first, real-time sync across devices | React, RxDB, Spring Boot, SSE, Redis |
+| **[News](https://news.atticloom.com/)** | Pulls ~95 Vietnamese news feeds, clusters articles into topics and summarizes what drives each one | Bun, SQLite, embeddings, HDBSCAN, LLM |
+| **[Chat](https://chat.atticloom.com/)** | Chat with end-to-end encryption: only the people in a conversation can read it | React, Fastify, Socket.IO, libsodium |
+| **[Homelab](https://status.atticloom.com/)** | Proxmox at home running these backends, with infrastructure and monitoring as code | Proxmox, OpenTofu, Ansible, Docker, Cloudflare Tunnel, Prometheus, Grafana, Loki |
+
+Finance, Plan, Chat and News are [AtticLoom](https://atticloom.com) products (sign-ups are invite-only for now, News is open); their source is private.
 
 ## Recent writing
 
