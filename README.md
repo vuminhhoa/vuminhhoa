@@ -23,12 +23,12 @@ Finance, Plan, Chat and News are [AtticLoom](https://atticloom.com) products (si
 ## Recent writing
 
 <!-- BLOG-POST-LIST:START -->
+- [Container memory limits from measured use, and runtimes that obey](https://vuminhhoa.com/en/blog/container-memory-limits-from-measured-use)
 - [DPoP-bound refresh tokens for a CLI with Keycloak, in 40 lines of Node](https://vuminhhoa.com/en/blog/dpop-refresh-token-cli-keycloak)
 - [Retrying LLM calls only when unbilled, and salvaging cut-off replies](https://vuminhhoa.com/en/blog/llm-pipeline-retry-only-unbilled)
 - [Stale InnoDB statistics made MySQL hash-join a million rows](https://vuminhhoa.com/en/blog/mysql-stale-innodb-statistics-hash-join)
 - [Docker internal networks for egress, after my own guard broke backups](https://vuminhhoa.com/en/blog/docker-internal-networks-egress-control)
-- [SSE cost 118 KB per device on Spring MVC: moving to Centrifugo](https://vuminhhoa.com/en/blog/sse-tomcat-to-centrifugo)
-- [grep -q under pipefail: how a match made my deploy script skip the deploy](https://vuminhhoa.com/en/blog/grep-q-pipefail-sigpipe-bash)<!-- BLOG-POST-LIST:END -->
+- [SSE cost 118 KB per device on Spring MVC: moving to Centrifugo](https://vuminhhoa.com/en/blog/sse-tomcat-to-centrifugo)<!-- BLOG-POST-LIST:END -->
 
 [All posts →](https://vuminhhoa.com/en/blog)
 
